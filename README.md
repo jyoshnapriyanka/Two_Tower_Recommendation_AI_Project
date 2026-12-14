@@ -140,35 +140,16 @@ The recommendation model is trained using user-product interaction data.
 
 The training process uses multiple epochs to learn meaningful user and product embeddings.
 
-Example training progress:
+### Example Training Progress
 
-Epoch
-
-Training Loss
-
-5
-
-0.6426
-
-10
-
-0.5730
-
-15
-
-0.5630
-
-20
-
-0.5201
-
-25
-
-0.5294
-
-30
-
-0.4853
+| Epoch | Training Loss |
+|:-----:|--------------:|
+| 5     | 0.6426        |
+| 10    | 0.5730        |
+| 15    | 0.5630        |
+| 20    | 0.5201        |
+| 25    | 0.5294        |
+| 30    | 0.4853        |
 
 💡 Applications
 
