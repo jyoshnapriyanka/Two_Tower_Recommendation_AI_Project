@@ -130,7 +130,76 @@ pip install -r requirements.txt
 python auth_db.py
 ```
 
-### Step 7: Run the Application
+Step 7: Run the Application
 
-```bash
 streamlit run app.py
+
+📈 Model Training
+
+The recommendation model is trained using user-product interaction data.
+
+The training process uses multiple epochs to learn meaningful user and product embeddings.
+
+Example training progress:
+
+Epoch
+
+Training Loss
+
+5
+
+0.6426
+
+10
+
+0.5730
+
+15
+
+0.5630
+
+20
+
+0.5201
+
+25
+
+0.5294
+
+30
+
+0.4853
+
+💡 Applications
+
+E-commerce Product Recommendations
+
+Personalized Shopping Platforms
+
+Online Retail Applications
+
+User Preference Analysis
+
+Product Discovery Systems
+
+🔮 Future Enhancements
+
+Integration with real-world datasets.
+
+Advanced recommendation algorithms.
+
+Real-time recommendation updates.
+
+Improved user preference tracking.
+
+Cloud deployment.
+
+Recommendation performance optimization.
+
+👩‍💻 Author
+
+Jyoshna Priyanka
+
+📜 License
+
+This project is developed for educational and learning purposes.
